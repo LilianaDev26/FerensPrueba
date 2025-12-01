@@ -50,7 +50,7 @@ cd backend
 Instala las dependencias
 ```
 npm install
-
+```
 ## Ejecuta el servidor
 ```
 npm run dev
@@ -65,7 +65,7 @@ cd frontend
 Instala las dependencias
 ```
 npm install
-
+```
 ## Ejecuta el servidor
 ```
 npm run dev
